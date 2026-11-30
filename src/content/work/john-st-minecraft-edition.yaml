@@ -25,3 +25,9 @@ blocks:
   - provider: file
     id: '696579986'
     title: john_st_20th_anniversary_minecraft_video_v14mp4
+- images:
+  - src: ../../assets/work/john-st-minecraft-edition/minecraft-party.jpg
+    alt: The john st. Minecraft party, with fireworks and everyone's avatars on a dance floor
+    wide: true   # only 1024px wide, but reads better full width
+  - src: ../../assets/work/john-st-minecraft-edition/minecraft-office.jpg
+    alt: The Minecraft replica of the john st. office, with the john st. Minecraft Edition logo and server address
