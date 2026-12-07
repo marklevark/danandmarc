@@ -53,9 +53,11 @@ blocks:
   - provider: file
     id: '155222039'
     title: Stove
+- videos:
   - provider: file
     id: '155222038'
     title: Couch
+- videos:
   - provider: file
     id: '155222040'
     title: Mattress
