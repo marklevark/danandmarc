@@ -12,9 +12,9 @@ blocks:
 - text: |-
     A&W was launching a smash burger. Which could be described as the same A&W you know and love, but smashed.
 
-    So we took the way it could be described and applied it to all the elements of an A&W - the design, the signage, an entire A&W restaurant.
+    So we took the way it could be described and applied it to all the elements of an A&W – the design, the signage, an entire A&W restaurant.
 
-    TLDR: We smashed everything
+    TLDR: We smashed everything.
 # Case study video hidden for now; to bring it back, uncomment:
 # - videos:
 #   - provider: file          # self-hosted: /media/smashed/smashed.mp4 (poster: smashed.jpg)
