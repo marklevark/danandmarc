@@ -10,9 +10,9 @@ awards:
   result: 1 x Silver, 1 x Bronze, 1 x Shortlist
 blocks:
 - text: |-
-    A&W was launching a smash burger. Which is the same A&W you know and love, but smashed.
+    A&W was launching a smash burger. Which one could describe as being the same A&W you know and love, but smashed.
 
-    So we took the A&W you know and love, and smashed it.
+    So we took the way one could describe the burger and did it to the entire restaurant.
 # Case study video hidden for now; to bring it back, uncomment:
 # - videos:
 #   - provider: file          # self-hosted: /media/smashed/smashed.mp4 (poster: smashed.jpg)
