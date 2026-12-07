@@ -112,9 +112,11 @@ blocks:
   - provider: file
     id: '352543978'
     title: Moustache
+- videos:
   - provider: file
     id: '352544081'
     title: Butterfly
+- videos:
   - provider: file
     id: '352544193'
     title: Bell
