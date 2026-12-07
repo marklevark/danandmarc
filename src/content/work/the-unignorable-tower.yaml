@@ -40,6 +40,7 @@ blocks:
   - provider: file
     id: '471103171'
     title: 'The #UNIGNORABLE Tower Case Study'
+    poster: /video/posters/the-unignorable-tower-471103171.jpg   # frame at 0:42
 - images:
   - src: ../../assets/work/the-unignorable-tower/tower-presentation-board-01.jpg
 - heading: The App
