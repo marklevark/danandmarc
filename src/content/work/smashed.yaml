@@ -9,7 +9,10 @@ awards:
 - show: ADCC
   result: 1 x Silver, 1 x Bronze, 1 x Shortlist
 blocks:
-- text: A&W was launching a smash burger. So we smashed everything in its honour.
+- text: |-
+    A&W was launching a smash burger. Which is the same A&W you know and love, but smashed.
+
+    So we took the A&W you know and love, and smashed it.
 # Case study video hidden for now; to bring it back, uncomment:
 # - videos:
 #   - provider: file          # self-hosted: /media/smashed/smashed.mp4 (poster: smashed.jpg)
